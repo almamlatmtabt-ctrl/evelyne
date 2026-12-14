@@ -1,0 +1,1276 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>دليل تعبئة رصيد أوريدو الكويت — إدارات للإتصالات</title>
+  <meta name="description" content="دليل شامل خطوة بخطوة لتعبئة رصيد أوريدو الكويت عبر التطبيق والموقع وأكواد USSD ومنافذ البيع. مقدم من إدارات للإتصالات وتقنية المعلومات.">
+  <meta name="claude:search" content="دليل إرشادي شامل لتعبئة رصيد أوريدو الكويت. يشرح طرق الشحن المختلفة خطوة بخطوة: التطبيق، الموقع، أكواد USSD، ومنافذ البيع. صفحة هبوط عربية احترافية متوافقة مع سياسات إعلانات جوجل. مقدم من إدارات للإتصالات وتقنية المعلومات.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Noto+Kufi+Arabic:wght@500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    /*
+      Edarat Ooredoo Guide — deep navy + crimson accent
+      Display: Noto Kufi Arabic / Body: IBM Plex Sans Arabic
+      Layout: single-column editorial with card sections
+    */
+    :root {
+      --bg: #FAFAF9;
+      --bg-alt: #F2F1ED;
+      --card: #FFFFFF;
+      --text: #111111;
+      --text-secondary: #4A4A4A;
+      --text-muted: #757575;
+      --accent: #B71C2B;
+      --accent-dark: #8B1521;
+      --accent-soft: #FEF0F1;
+      --accent-glow: rgba(183,28,43,0.08);
+      --navy: #0C1B33;
+      --navy-mid: #152744;
+      --navy-light: #1E3558;
+      --gold: #D4A843;
+      --gold-soft: #FBF5E8;
+      --border: #E5E4DF;
+      --radius: 14px;
+      --radius-sm: 8px;
+      --shadow-sm: 0 1px 2px rgba(0,0,0,0.04);
+      --shadow: 0 2px 8px rgba(0,0,0,0.06);
+      --shadow-lg: 0 8px 24px rgba(0,0,0,0.08);
+      --font-display: 'Noto Kufi Arabic', sans-serif;
+      --font-body: 'IBM Plex Sans Arabic', sans-serif;
+      --transition: 0.2s ease;
+      color-scheme: light;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg: #0A0A0C;
+        --bg-alt: #111115;
+        --card: #18181C;
+        --text: #EEEEEE;
+        --text-secondary: #B0B0B0;
+        --text-muted: #808080;
+        --accent: #E8384F;
+        --accent-dark: #FF4D66;
+        --accent-soft: #2A1118;
+        --accent-glow: rgba(232,56,79,0.1);
+        --navy: #0D1520;
+        --navy-mid: #131E30;
+        --navy-light: #1A2940;
+        --gold: #E0B84E;
+        --gold-soft: #1E1A0F;
+        --border: #2A2A2E;
+        --shadow-sm: 0 1px 2px rgba(0,0,0,0.2);
+        --shadow: 0 2px 8px rgba(0,0,0,0.3);
+        --shadow-lg: 0 8px 24px rgba(0,0,0,0.4);
+        color-scheme: dark;
+      }
+    }
+
+    :root[data-theme="dark"] {
+      --bg: #0A0A0C;
+      --bg-alt: #111115;
+      --card: #18181C;
+      --text: #EEEEEE;
+      --text-secondary: #B0B0B0;
+      --text-muted: #808080;
+      --accent: #E8384F;
+      --accent-dark: #FF4D66;
+      --accent-soft: #2A1118;
+      --accent-glow: rgba(232,56,79,0.1);
+      --navy: #0D1520;
+      --navy-mid: #131E30;
+      --navy-light: #1A2940;
+      --gold: #E0B84E;
+      --gold-soft: #1E1A0F;
+      --border: #2A2A2E;
+      --shadow-sm: 0 1px 2px rgba(0,0,0,0.2);
+      --shadow: 0 2px 8px rgba(0,0,0,0.3);
+      --shadow-lg: 0 8px 24px rgba(0,0,0,0.4);
+      color-scheme: dark;
+    }
+
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--font-body);
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.8;
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    /* ═══════════ NAV ═══════════ */
+    .nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(250,250,249,0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      padding: 0 24px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) .nav { background: rgba(10,10,12,0.92); }
+    }
+    :root[data-theme="dark"] .nav { background: rgba(10,10,12,0.92); }
+
+    .nav-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 60px;
+    }
+
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+      color: var(--text);
+    }
+
+    .nav-logo {
+      width: 36px;
+      height: 36px;
+      background: var(--navy);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .nav-logo svg { width: 20px; height: 20px; }
+
+    .nav-brand-text {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 15px;
+      line-height: 1.3;
+    }
+
+    .nav-brand-sub {
+      font-size: 11px;
+      font-weight: 400;
+      color: var(--text-muted);
+      display: block;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 6px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-secondary);
+      text-decoration: none;
+      padding: 6px 14px;
+      border-radius: 100px;
+      transition: background var(--transition), color var(--transition);
+    }
+
+    .nav-links a:hover { background: var(--accent-soft); color: var(--accent); }
+
+    @media (max-width: 600px) {
+      .nav-links { display: none; }
+    }
+
+    /* ═══════════ HERO ═══════════ */
+    .hero {
+      background: var(--navy);
+      position: relative;
+      overflow: hidden;
+      padding: 72px 24px 64px;
+    }
+
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -40%;
+      left: -20%;
+      width: 70%;
+      height: 180%;
+      background: radial-gradient(ellipse, rgba(183,28,43,0.12) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero::after {
+      content: '';
+      position: absolute;
+      bottom: -30%;
+      right: -15%;
+      width: 50%;
+      height: 140%;
+      background: radial-gradient(ellipse, rgba(212,168,67,0.08) 0%, transparent 70%);
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      max-width: 720px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+      text-align: center;
+    }
+
+    .hero-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(255,255,255,0.07);
+      border: 1px solid rgba(255,255,255,0.12);
+      border-radius: 100px;
+      padding: 7px 18px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--gold);
+      margin-bottom: 28px;
+    }
+
+    .hero-pill-dot {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--gold);
+    }
+
+    .hero h1 {
+      font-family: var(--font-display);
+      font-size: clamp(30px, 5.5vw, 48px);
+      font-weight: 900;
+      line-height: 1.25;
+      color: #fff;
+      margin-bottom: 18px;
+      text-wrap: balance;
+    }
+
+    .hero h1 span { color: var(--gold); }
+
+    .hero-desc {
+      font-size: 17px;
+      line-height: 1.85;
+      color: rgba(255,255,255,0.72);
+      max-width: 560px;
+      margin: 0 auto 36px;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-family: var(--font-body);
+      font-weight: 600;
+      font-size: 15px;
+      padding: 14px 30px;
+      border-radius: 100px;
+      border: none;
+      cursor: pointer;
+      text-decoration: none;
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+
+    .btn:hover { transform: translateY(-1px); }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #fff;
+      box-shadow: 0 4px 16px rgba(183,28,43,0.3);
+    }
+
+    .btn-primary:hover { box-shadow: 0 6px 24px rgba(183,28,43,0.4); }
+
+    .btn-ghost {
+      background: rgba(255,255,255,0.08);
+      color: #fff;
+      border: 1px solid rgba(255,255,255,0.18);
+    }
+
+    .btn-ghost:hover { background: rgba(255,255,255,0.12); }
+
+    /* ═══════════ TRUST BAR ═══════════ */
+    .trust-bar {
+      background: var(--bg-alt);
+      border-bottom: 1px solid var(--border);
+      padding: 20px 24px;
+    }
+
+    .trust-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 32px;
+      flex-wrap: wrap;
+    }
+
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--text-secondary);
+    }
+
+    .trust-icon {
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--accent-soft);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .trust-icon svg { width: 14px; height: 14px; }
+
+    /* ═══════════ CONTAINER ═══════════ */
+    .container { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+
+    /* ═══════════ SECTION ═══════════ */
+    section { padding: 64px 0; }
+
+    .section-eyebrow {
+      font-family: var(--font-display);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(24px, 3.5vw, 32px);
+      font-weight: 800;
+      line-height: 1.3;
+      margin-bottom: 10px;
+      text-wrap: balance;
+    }
+
+    .section-subtitle {
+      font-size: 15px;
+      color: var(--text-muted);
+      max-width: 520px;
+      margin-bottom: 36px;
+      line-height: 1.75;
+    }
+
+    /* ═══════════ METHODS GRID ═══════════ */
+    .methods-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+
+    @media (max-width: 768px) { .methods-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 420px) { .methods-grid { grid-template-columns: 1fr; } }
+
+    .method-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 28px 20px;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+      transition: box-shadow var(--transition), transform var(--transition), border-color var(--transition);
+      cursor: pointer;
+      text-decoration: none;
+      color: inherit;
+      display: block;
+    }
+
+    .method-card:hover {
+      box-shadow: var(--shadow-lg);
+      transform: translateY(-3px);
+      border-color: var(--accent);
+    }
+
+    .method-icon-wrap {
+      width: 56px;
+      height: 56px;
+      margin: 0 auto 16px;
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+    }
+
+    .method-icon-wrap.app { background: linear-gradient(135deg, #EBF5FF, #D6ECFF); }
+    .method-icon-wrap.web { background: linear-gradient(135deg, #F0FBF0, #D6F5D6); }
+    .method-icon-wrap.ussd { background: linear-gradient(135deg, #FFF5EB, #FFE8CC); }
+    .method-icon-wrap.retail { background: linear-gradient(135deg, #F5EBFF, #E8D6FF); }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) .method-icon-wrap.app { background: linear-gradient(135deg, #0D1E30, #142A42); }
+      :root:not([data-theme="light"]) .method-icon-wrap.web { background: linear-gradient(135deg, #0D1E0D, #142A14); }
+      :root:not([data-theme="light"]) .method-icon-wrap.ussd { background: linear-gradient(135deg, #1E180D, #2A2014); }
+      :root:not([data-theme="light"]) .method-icon-wrap.retail { background: linear-gradient(135deg, #180D1E, #201428); }
+    }
+    :root[data-theme="dark"] .method-icon-wrap.app { background: linear-gradient(135deg, #0D1E30, #142A42); }
+    :root[data-theme="dark"] .method-icon-wrap.web { background: linear-gradient(135deg, #0D1E0D, #142A14); }
+    :root[data-theme="dark"] .method-icon-wrap.ussd { background: linear-gradient(135deg, #1E180D, #2A2014); }
+    :root[data-theme="dark"] .method-icon-wrap.retail { background: linear-gradient(135deg, #180D1E, #201428); }
+
+    .method-card h3 {
+      font-family: var(--font-display);
+      font-size: 15px;
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+
+    .method-card p { font-size: 13px; color: var(--text-muted); line-height: 1.6; }
+
+    /* ═══════════ STEPS SECTION ═══════════ */
+    .steps-section { background: var(--bg-alt); }
+
+    .tabs {
+      display: flex;
+      gap: 6px;
+      margin-bottom: 28px;
+      flex-wrap: wrap;
+    }
+
+    .tab-btn {
+      font-family: var(--font-body);
+      font-size: 14px;
+      font-weight: 600;
+      padding: 10px 20px;
+      border-radius: 100px;
+      border: 1px solid var(--border);
+      background: var(--card);
+      color: var(--text-secondary);
+      cursor: pointer;
+      transition: all var(--transition);
+    }
+
+    .tab-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+    .tab-btn.active {
+      background: var(--accent);
+      color: #fff;
+      border-color: var(--accent);
+    }
+
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+
+    .step-list { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+
+    .step-item {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px 24px;
+      display: flex;
+      align-items: flex-start;
+      gap: 18px;
+      box-shadow: var(--shadow-sm);
+      transition: box-shadow var(--transition);
+    }
+
+    .step-item:hover { box-shadow: var(--shadow); }
+
+    .step-num {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: var(--gold);
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .step-content { flex: 1; min-width: 0; }
+    .step-content strong { font-weight: 600; color: var(--text); }
+    .step-content p { font-size: 15px; line-height: 1.75; color: var(--text-secondary); }
+
+    .step-hint {
+      margin-top: 8px;
+      font-size: 13px;
+      color: var(--text-muted);
+      background: var(--bg-alt);
+      padding: 8px 14px;
+      border-radius: var(--radius-sm);
+      border-right: 3px solid var(--gold);
+    }
+
+    /* ═══════════ AMOUNTS TABLE ═══════════ */
+    .amounts-section { border-bottom: 1px solid var(--border); }
+
+    .amounts-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 12px;
+    }
+
+    .amount-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px 16px;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+      transition: border-color var(--transition), box-shadow var(--transition);
+    }
+
+    .amount-card:hover { border-color: var(--accent); box-shadow: var(--shadow); }
+
+    .amount-value {
+      font-family: var(--font-display);
+      font-size: 28px;
+      font-weight: 900;
+      color: var(--accent);
+      line-height: 1;
+      margin-bottom: 4px;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .amount-unit {
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .amount-popular {
+      margin-top: 10px;
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 600;
+      background: var(--gold-soft);
+      color: var(--gold);
+      padding: 3px 10px;
+      border-radius: 100px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) .amount-popular { color: var(--gold); }
+    }
+
+    /* ═══════════ TIPS ═══════════ */
+    .tips-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+    }
+
+    @media (max-width: 600px) { .tips-grid { grid-template-columns: 1fr; } }
+
+    .tip-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      display: flex;
+      gap: 16px;
+      align-items: flex-start;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .tip-badge {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      background: var(--accent-soft);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .tip-badge svg { width: 20px; height: 20px; }
+
+    .tip-card h4 { font-weight: 600; font-size: 15px; margin-bottom: 4px; }
+    .tip-card p { font-size: 14px; color: var(--text-muted); line-height: 1.7; }
+
+    /* ═══════════ FAQ ═══════════ */
+    .faq-section { background: var(--bg-alt); }
+
+    .faq-list {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      max-width: 720px;
+    }
+
+    .faq-item {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+    }
+
+    .faq-q {
+      width: 100%;
+      background: none;
+      border: none;
+      padding: 20px 24px;
+      font-family: var(--font-body);
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text);
+      text-align: right;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .faq-q:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; border-radius: var(--radius); }
+
+    .faq-chevron {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+      transition: transform 0.25s;
+      color: var(--text-muted);
+    }
+
+    .faq-item.open .faq-chevron { transform: rotate(180deg); }
+
+    .faq-a {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease;
+    }
+
+    .faq-a-inner {
+      padding: 0 24px 20px;
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.85;
+    }
+
+    /* ═══════════ DISCLOSURE ═══════════ */
+    .disclosure-box {
+      background: var(--gold-soft);
+      border: 1px solid var(--border);
+      border-right: 4px solid var(--gold);
+      border-radius: var(--radius);
+      padding: 24px;
+      margin-top: 48px;
+    }
+
+    .disclosure-box h4 {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 15px;
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+
+    .disclosure-box p {
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.85;
+    }
+
+    /* ═══════════ FOOTER ═══════════ */
+    footer {
+      background: var(--navy);
+      color: rgba(255,255,255,0.65);
+      padding: 48px 24px 32px;
+    }
+
+    .footer-inner {
+      max-width: 960px;
+      margin: 0 auto;
+    }
+
+    .footer-top {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 40px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid rgba(255,255,255,0.08);
+      margin-bottom: 24px;
+    }
+
+    @media (max-width: 600px) {
+      .footer-top { grid-template-columns: 1fr; gap: 28px; }
+    }
+
+    .footer-brand-name {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 18px;
+      color: #fff;
+      margin-bottom: 8px;
+    }
+
+    .footer-brand-desc {
+      font-size: 13px;
+      line-height: 1.75;
+      max-width: 320px;
+    }
+
+    .footer-col h5 {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 13px;
+      color: rgba(255,255,255,0.4);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 14px;
+    }
+
+    .footer-col ul { list-style: none; }
+
+    .footer-col li { margin-bottom: 8px; }
+
+    .footer-col a {
+      font-size: 14px;
+      color: rgba(255,255,255,0.65);
+      text-decoration: none;
+      transition: color var(--transition);
+    }
+
+    .footer-col a:hover { color: var(--gold); }
+
+    .footer-bottom {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .footer-copy { font-size: 12px; color: rgba(255,255,255,0.35); }
+
+    .footer-badges {
+      display: flex;
+      gap: 8px;
+    }
+
+    .footer-badge {
+      font-size: 11px;
+      font-weight: 500;
+      padding: 4px 12px;
+      border-radius: 100px;
+      border: 1px solid rgba(255,255,255,0.1);
+      color: rgba(255,255,255,0.5);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ═══ NAV ═══ -->
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-brand">
+        <div class="nav-logo">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 2L2 7l10 5 10-5-10-5z" fill="#D4A843"/><path d="M2 17l10 5 10-5" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/><path d="M2 12l10 5 10-5" stroke="rgba(255,255,255,0.4)" stroke-width="1.5" stroke-linecap="round"/></svg>
+        </div>
+        <div>
+          <span class="nav-brand-text">إدارات للإتصالات</span>
+          <span class="nav-brand-sub">Edarat Group</span>
+        </div>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#methods">الطرق</a></li>
+        <li><a href="#steps">الخطوات</a></li>
+        <li><a href="about.html">من نحن</a></li>
+        <li><a href="contact.html">تواصل معنا</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ═══ HERO ═══ -->
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="hero-pill">
+        <span class="hero-pill-dot"></span>
+        دليل إرشادي مستقل — مقدم من إدارات
+      </div>
+      <h1>كيف تعبّئ رصيد<br><span>أوريدو الكويت</span></h1>
+      <p class="hero-desc">دليل شامل بالخطوات لجميع طرق تعبئة الرصيد — من التطبيق والموقع الإلكتروني وأكواد الاتصال السريع ومنافذ البيع المعتمدة</p>
+      <div class="hero-actions">
+        <a href="#steps" class="btn btn-primary">
+          ابدأ الشرح
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 3v10M3 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#methods" class="btn btn-ghost">استعرض الطرق</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ═══ TRUST BAR ═══ -->
+  <div class="trust-bar">
+    <div class="trust-inner">
+      <div class="trust-item">
+        <div class="trust-icon">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="var(--accent)" stroke-width="2"/></svg>
+        </div>
+        معلومات موثوقة ومحدثة
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon">
+          <svg viewBox="0 0 24 24" fill="none"><path d="M22 11.08V12a10 10 0 11-5.93-9.14" stroke="var(--accent)" stroke-width="2" stroke-linecap="round"/><path d="M22 4L12 14.01l-3-3" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        شرح خطوة بخطوة
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon">
+          <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="var(--accent)" stroke-width="2"/><path d="M12 6v6l4 2" stroke="var(--accent)" stroke-width="2" stroke-linecap="round"/></svg>
+        </div>
+        تعبئة في أقل من دقيقة
+      </div>
+    </div>
+  </div>
+
+  <!-- ═══ METHODS ═══ -->
+  <section id="methods">
+    <div class="container">
+      <div class="section-eyebrow">الطرق المتاحة</div>
+      <h2 class="section-title">أربع طرق لتعبئة رصيدك</h2>
+      <p class="section-subtitle">اختر الطريقة الأنسب لك حسب ما يتوفر لديك — جميعها سهلة وآمنة.</p>
+
+      <div class="methods-grid">
+        <a href="#steps" class="method-card" onclick="switchTab('app')">
+          <div class="method-icon-wrap app">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><rect x="5" y="1" width="14" height="22" rx="3" stroke="#2563EB" stroke-width="1.8"/><circle cx="12" cy="19" r="1" fill="#2563EB"/><path d="M9 5h6" stroke="#2563EB" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3>تطبيق My Ooredoo</h3>
+          <p>شحن فوري من التطبيق الرسمي على هاتفك</p>
+        </a>
+        <a href="#steps" class="method-card" onclick="switchTab('web')">
+          <div class="method-icon-wrap web">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><rect x="2" y="3" width="20" height="18" rx="3" stroke="#16A34A" stroke-width="1.8"/><path d="M2 8h20" stroke="#16A34A" stroke-width="1.5"/><circle cx="5" cy="5.5" r="0.8" fill="#16A34A"/><circle cx="7.5" cy="5.5" r="0.8" fill="#16A34A"/></svg>
+          </div>
+          <h3>الموقع الإلكتروني</h3>
+          <p>تعبئة سريعة من أي متصفح إنترنت</p>
+        </a>
+        <a href="#steps" class="method-card" onclick="switchTab('ussd')">
+          <div class="method-icon-wrap ussd">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M5 4h4l2 5-2.5 1.5A11 11 0 0013.5 15L15 12.5l5 2v4a2 2 0 01-2 2A16 16 0 013 4a2 2 0 012-2" stroke="#D97706" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>أكواد USSD</h3>
+          <p>رمز مختصر بدون حاجة للإنترنت</p>
+        </a>
+        <a href="#steps" class="method-card" onclick="switchTab('retail')">
+          <div class="method-icon-wrap retail">
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2V9z" stroke="#7C3AED" stroke-width="1.8"/><path d="M9 22V12h6v10" stroke="#7C3AED" stroke-width="1.5" stroke-linecap="round"/></svg>
+          </div>
+          <h3>منافذ البيع</h3>
+          <p>بطاقات شحن من الجمعيات والمحلات</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ STEPS ═══ -->
+  <section class="steps-section" id="steps">
+    <div class="container">
+      <div class="section-eyebrow">خطوة بخطوة</div>
+      <h2 class="section-title">الشرح التفصيلي لكل طريقة</h2>
+      <p class="section-subtitle">اختر الطريقة ثم اتبع الخطوات — العملية لا تستغرق أكثر من دقيقة.</p>
+
+      <!-- Tabs -->
+      <div class="tabs" role="tablist">
+        <button class="tab-btn active" role="tab" aria-selected="true" data-tab="app" id="tab-app">تطبيق My Ooredoo</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="web" id="tab-web">الموقع الإلكتروني</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="ussd" id="tab-ussd">أكواد USSD</button>
+        <button class="tab-btn" role="tab" aria-selected="false" data-tab="retail" id="tab-retail">منافذ البيع</button>
+      </div>
+
+      <!-- Tab: App -->
+      <div class="tab-panel active" id="panel-app" role="tabpanel" aria-labelledby="tab-app">
+        <ol class="step-list">
+          <li class="step-item">
+            <span class="step-num">1</span>
+            <div class="step-content">
+              <p>حمّل تطبيق <strong>My Ooredoo</strong> من App Store أو Google Play إذا لم يكن مثبتاً على جهازك.</p>
+            </div>
+          </li>
+          <li class="step-item">
+            <span class="step-num">2</span>
+            <div class="step-content">
+              <p>افتح التطبيق وسجّل الدخول بـ<strong>رقم هاتفك</strong> ورمز التحقق المرسل عبر رسالة نصية.</p>
+            </div>
+          </li>
+          <li class="step-item">
+            <span class="step-num">3</span>
+            <div class="step-content">
+              <p>اضغط على <strong>"تعبئة الرصيد"</strong> أو <strong>"Recharge"</strong> من الشاشة الرئيسية.</p>
+            </div>
+          </li>
+          <li class="step-item">
+            <span class="step-num">4</span>
+            <div class="step-content">
+              <p>اختر <strong>المبلغ</strong> المطلوب — تتوفر فئات جاهزة (1، 3، 5، 10 د.ك) أو أدخل مبلغاً مخصصاً.</p>
+            </div>
+          </li>
+          <li class="step-item">
+            <span class="step-num">5</span>
+            <div class="step-content">
+              <p>اختر <strong>طريقة الدفع</strong> المناسبة وأكّد العملية.</p>
+              <div class="step-hint">طرق الدفع المتاحة: بطاقة ائتمان/خصم — K-NET — المحفظة الإلكترونية</div>
+            </div>
+          </li>
+          <li class="step-item">
+            <span class="step-num">6</span>
+            <div class="step-content">
+              <p>ستصلك <strong>رسالة تأكيد</strong> فورية بنجاح التعبئة وإضافة الرصيد إلى خطك.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+
+      <!-- Tab: Web -->
+      <div class="tab-panel" id="panel-web" role="tabpanel" aria-labelledby="tab-web">
+        <ol class="step-list">
+          <li class="step-item">
+            <span class="step-num">1</span>
+            <div class="step-content">
+              <p>افتح متصفح الإنترنت وانتقل إلى <strong>الموقع الرسمي لأوريدو الكويت</strong> (ooredoo.com.kw).</p>
+            </div>
+          </li>
+          <li class="step-item">
+            <span class="step-num">2</span>
+            <div class="step-content">
+              <p>اضغط على <strong>"تعبئة سريعة"</strong> أو <strong>"Quick Recharge"</strong> من الصفحة الرئيسية.</p>
+            </div>
+          </li>
+          <li class="step-item">
+            <span class="step-num">3</span>
+            <div class="step-content">
+              <p>أدخل <strong>رقم هاتف أوريدو</strong> الذي تريد تعبئته.</p>
+              <div class="step-hint">يمكنك تعبئة رقمك أو رقم شخص آخر من هنا</div>
+            </div>
+          </li>
+          <li class="step-item">
+            <span class="step-num">4</span>
+            <div class="step-content">
+              <p>اختر <strong>فئة المبلغ</strong> المناسبة وأكمل الدفع عبر K-NET أو بطاقة الائتمان.</p>
+            </div>
+          </li>
+          <li class="step-item">
+            <span class="step-num">5</span>
+            <div class="step-content">
+              <p>بعد نجاح العملية، ستظهر صفحة <strong>تأكيد</strong> وسيُضاف الرصيد فوراً.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+
+      <!-- Tab: USSD -->
+      <div class="tab-panel" id="panel-ussd" role="tabpanel" aria-labelledby="tab-ussd">
+        <ol class="step-list">
+          <li class="step-item">
+            <span class="step-num">1</span>
+            <div class="step-content">
+              <p>افتح تطبيق <strong>الاتصال</strong> (Dialer) على هاتفك.</p>
+            </div>
+          </li>
+          <li class="step-item">
+            <span class="step-num">2</span>
+            <div class="step-content">
+              <p>اطلب الرمز <strong dir="ltr" style="font-variant-numeric:tabular-nums">*141#</strong> ثم اضغط اتصال.</p>
+              <div class="step-hint">هذا الرمز يوصلك لقائمة الخدمة الذاتية بدون الحاجة للإنترنت</div>
+            </div>
+          </li>
+          <li class="step-item">
+            <span class="step-num">3</span>
+            <div class="step-content">
+              <p>اتبع <strong>التعليمات الظاهرة</strong> على الشاشة لاختيار خيار تعبئة الرصيد.</p>
+            </div>
+          </li>
+          <li class="step-item">
+            <span class="step-num">4</span>
+            <div class="step-content">
+              <p>أدخل رقم بطاقة الشحن أو اختر <strong>الدفع الإلكتروني</strong> حسب الخيارات المتاحة.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+
+      <!-- Tab: Retail -->
+      <div class="tab-panel" id="panel-retail" role="tabpanel" aria-labelledby="tab-retail">
+        <ol class="step-list">
+          <li class="step-item">
+            <span class="step-num">1</span>
+            <div class="step-content">
+              <p>اشترِ <strong>بطاقة شحن أوريدو</strong> من أي جمعية تعاونية، محل هواتف، أو منفذ بيع معتمد في الكويت.</p>
+            </div>
+          </li>
+          <li class="step-item">
+            <span class="step-num">2</span>
+            <div class="step-content">
+              <p>اكشط الشريط الفضي على ظهر البطاقة للحصول على <strong>رقم الشحن السري</strong>.</p>
+              <div class="step-hint">الرقم السري مكوّن عادةً من 14 خانة — احتفظ به ولا تشاركه</div>
+            </div>
+          </li>
+          <li class="step-item">
+            <span class="step-num">3</span>
+            <div class="step-content">
+              <p>اطلب <strong dir="ltr">*141*</strong> ثم أدخل رقم الشحن السري متبوعاً بـ <strong dir="ltr">#</strong> واضغط اتصال.</p>
+            </div>
+          </li>
+          <li class="step-item">
+            <span class="step-num">4</span>
+            <div class="step-content">
+              <p>ستصلك <strong>رسالة تأكيد</strong> بإضافة الرصيد إلى خطك فوراً.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ AMOUNTS ═══ -->
+  <section class="amounts-section" id="amounts">
+    <div class="container">
+      <div class="section-eyebrow">فئات الشحن</div>
+      <h2 class="section-title">الفئات المتاحة للتعبئة</h2>
+      <p class="section-subtitle">الفئات الشائعة لتعبئة رصيد أوريدو الكويت — قد تختلف حسب قناة الشحن.</p>
+
+      <div class="amounts-grid">
+        <div class="amount-card">
+          <div class="amount-value">1</div>
+          <div class="amount-unit">دينار كويتي</div>
+        </div>
+        <div class="amount-card">
+          <div class="amount-value">2</div>
+          <div class="amount-unit">دينار كويتي</div>
+        </div>
+        <div class="amount-card">
+          <div class="amount-value">3</div>
+          <div class="amount-unit">دينار كويتي</div>
+        </div>
+        <div class="amount-card">
+          <div class="amount-value">5</div>
+          <div class="amount-unit">دينار كويتي</div>
+          <span class="amount-popular">الأكثر شيوعاً</span>
+        </div>
+        <div class="amount-card">
+          <div class="amount-value">10</div>
+          <div class="amount-unit">دينار كويتي</div>
+          <span class="amount-popular">الأكثر شيوعاً</span>
+        </div>
+        <div class="amount-card">
+          <div class="amount-value">20</div>
+          <div class="amount-unit">دينار كويتي</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ TIPS ═══ -->
+  <section id="tips">
+    <div class="container">
+      <div class="section-eyebrow">نصائح ذهبية</div>
+      <h2 class="section-title">احصل على أقصى استفادة</h2>
+      <p class="section-subtitle">نصائح عملية لتوفير المال والاستفادة من العروض والحفاظ على رصيدك.</p>
+
+      <div class="tips-grid">
+        <div class="tip-card">
+          <div class="tip-badge">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div>
+            <h4>فعّل التجديد التلقائي</h4>
+            <p>اضبط التعبئة التلقائية من التطبيق عند انخفاض رصيدك عن حد معين لضمان استمرار الخدمة.</p>
+          </div>
+        </div>
+        <div class="tip-card">
+          <div class="tip-badge">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M9 5H2v7l9.5 9.5a2 2 0 002.83 0L21 14.83a2 2 0 000-2.83L11.5 2.5" stroke="var(--accent)" stroke-width="2" stroke-linecap="round"/><circle cx="6" cy="9" r="1" fill="var(--accent)"/></svg>
+          </div>
+          <div>
+            <h4>تابع العروض الموسمية</h4>
+            <p>أوريدو تطرح عروض رصيد مضاعف بشكل دوري في الأعياد والمناسبات — فعّل الإشعارات من التطبيق.</p>
+          </div>
+        </div>
+        <div class="tip-card">
+          <div class="tip-badge">
+            <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="var(--accent)" stroke-width="2"/><path d="M12 6v6l4 2" stroke="var(--accent)" stroke-width="2" stroke-linecap="round"/></svg>
+          </div>
+          <div>
+            <h4>تحقق من صلاحية الرصيد</h4>
+            <p>بعد التعبئة، تحقق من تاريخ انتهاء الصلاحية عبر <strong dir="ltr">*141#</strong> أو من التطبيق لتجنب فقدان رصيدك.</p>
+          </div>
+        </div>
+        <div class="tip-card">
+          <div class="tip-badge">
+            <svg viewBox="0 0 24 24" fill="none"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="var(--accent)" stroke-width="2"/></svg>
+          </div>
+          <div>
+            <h4>احمِ بطاقة الشحن</h4>
+            <p>لا تشارك رقم بطاقة الشحن مع أحد قبل استخدامه، واستخدم فقط القنوات الرسمية لتعبئة الرصيد.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FAQ ═══ -->
+  <section class="faq-section" id="faq">
+    <div class="container">
+      <div class="section-eyebrow">أسئلة شائعة</div>
+      <h2 class="section-title">الأسئلة الأكثر تكراراً</h2>
+      <p class="section-subtitle">إجابات مباشرة على أكثر الأسئلة شيوعاً حول تعبئة رصيد أوريدو الكويت.</p>
+
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>هل يمكنني تعبئة رصيد شخص آخر؟</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">نعم، يمكنك تعبئة رصيد أي رقم أوريدو كويتي عبر التطبيق أو الموقع الإلكتروني. عند خطوة إدخال الرقم، أدخل رقم الشخص الآخر بدلاً من رقمك وأكمل الدفع بشكل طبيعي.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>ما هو الحد الأدنى والأقصى للتعبئة؟</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">الحد الأدنى يبدأ عادةً من 1 دينار كويتي عبر التطبيق والموقع. بطاقات الشحن تتوفر بفئات محددة. للاطلاع على أحدث الفئات والحدود، راجع تطبيق My Ooredoo الرسمي أو تواصل مع خدمة العملاء 121.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>ماذا أفعل إذا لم يُضَف الرصيد بعد التعبئة؟</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">تأكد أولاً من صحة رقم الشحن أو إتمام عملية الدفع بنجاح. إذا استمرت المشكلة، تواصل مع خدمة عملاء أوريدو عبر الرقم <strong>121</strong> من خط أوريدو، أو عبر حساباتهم الرسمية على مواقع التواصل الاجتماعي. احتفظ بإيصال الدفع أو رقم بطاقة الشحن كمرجع.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>هل التعبئة عبر الإنترنت آمنة؟</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">نعم، التعبئة عبر التطبيق الرسمي والموقع الرسمي لأوريدو آمنة ومشفّرة. تأكد دائماً من أنك تستخدم القنوات الرسمية فقط وتجنب أي روابط مشبوهة أو مواقع غير موثوقة.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>كيف أعرف رصيدي الحالي؟</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">عدة طرق: من تطبيق My Ooredoo (يظهر الرصيد في الصفحة الرئيسية)، أو بالاتصال بالرمز <strong dir="ltr">*141#</strong>، أو عبر الاتصال بخدمة العملاء على الرقم <strong>121</strong>.</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">
+            <span>هل أحتاج إنترنت لتعبئة الرصيد؟</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">ليس بالضرورة. التعبئة عبر أكواد USSD (<strong dir="ltr">*141#</strong>) وبطاقات الشحن لا تحتاج إنترنت — تحتاج فقط شبكة الاتصال. أما التطبيق والموقع فيحتاجان اتصالاً بالإنترنت.</div></div>
+        </div>
+      </div>
+
+      <!-- DISCLOSURE -->
+      <div class="disclosure-box">
+        <h4>إفصاح وإخلاء مسؤولية</h4>
+        <p>
+          هذا الموقع مقدم من <strong>إدارات للإتصالات وتقنية المعلومات</strong> (Edarat Group) كـ<strong>دليل إرشادي مستقل</strong> ولا يتبع لشركة أوريدو الكويت (Ooredoo Kuwait) ولا يمثلها رسمياً. جميع العلامات التجارية المذكورة هي ملك لأصحابها وتُستخدم لأغراض وصفية فقط. المعلومات المقدمة لأغراض تعليمية وإرشادية وقد تتغير دون إشعار مسبق. للحصول على أحدث المعلومات والأسعار الرسمية، يرجى زيارة الموقع الرسمي لأوريدو الكويت أو الاتصال بخدمة العملاء مباشرة على الرقم 121.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div>
+          <div class="footer-brand-name">إدارات للإتصالات وتقنية المعلومات</div>
+          <p class="footer-brand-desc">شركة متخصصة في خدمات شبكات تقنية المعلومات واستشارات الشبكات الإلكترونية — مقرها دبي Silicon Oasis، الإمارات العربية المتحدة.</p>
+        </div>
+        <div class="footer-col">
+          <h5>الصفحة</h5>
+          <ul>
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="about.html">من نحن</a></li>
+            <li><a href="contact.html">تواصل معنا</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h5>قانوني</h5>
+          <ul>
+            <li><a href="privacy.html">سياسة الخصوصية</a></li>
+            <li><a href="terms.html">شروط الاستخدام</a></li>
+            <li><a href="disclaimer.html">إخلاء المسؤولية</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">&copy; 2024 إدارات للإتصالات وتقنية المعلومات — Edarat Group. جميع الحقوق محفوظة. دليل إرشادي مستقل.</span>
+        <div class="footer-badges">
+          <span class="footer-badge">رخصة رقم 1461</span>
+          <span class="footer-badge">DSO — دبي</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Tab switching
+    function switchTab(tabId) {
+      document.querySelectorAll('.tab-btn').forEach(function(btn) {
+        var isActive = btn.dataset.tab === tabId;
+        btn.classList.toggle('active', isActive);
+        btn.setAttribute('aria-selected', isActive);
+      });
+      document.querySelectorAll('.tab-panel').forEach(function(panel) {
+        panel.classList.toggle('active', panel.id === 'panel-' + tabId);
+      });
+    }
+
+    document.querySelectorAll('.tab-btn').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        switchTab(this.dataset.tab);
+      });
+    });
+
+    // FAQ accordion
+    document.querySelectorAll('.faq-q').forEach(function(btn) {
+      btn.addEventListener('click', function() {
+        var item = this.closest('.faq-item');
+        var answer = item.querySelector('.faq-a');
+        var isOpen = item.classList.contains('open');
+
+        document.querySelectorAll('.faq-item').forEach(function(el) {
+          el.classList.remove('open');
+          el.querySelector('.faq-q').setAttribute('aria-expanded', 'false');
+          el.querySelector('.faq-a').style.maxHeight = '0';
+        });
+
+        if (!isOpen) {
+          item.classList.add('open');
+          this.setAttribute('aria-expanded', 'true');
+          answer.style.maxHeight = answer.scrollHeight + 'px';
+        }
+      });
+    });
+
+  </script>
+</body>
+</html>
