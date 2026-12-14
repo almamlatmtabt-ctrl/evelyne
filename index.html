@@ -267,9 +267,11 @@
 
     .hero-actions {
       display: flex;
+      flex-direction: column;
       gap: 12px;
-      justify-content: center;
-      flex-wrap: wrap;
+      align-items: center;
+      max-width: 320px;
+      margin: 0 auto;
     }
 
     .btn {
@@ -816,11 +818,9 @@
       <h1>كيف تعبّئ رصيد<br><span>أوريدو الكويت</span></h1>
       <p class="hero-desc">دليل شامل بالخطوات لجميع طرق تعبئة الرصيد — من التطبيق والموقع الإلكتروني وأكواد الاتصال السريع ومنافذ البيع المعتمدة</p>
       <div class="hero-actions">
-        <a href="#steps" class="btn btn-primary">
-          ابدأ الشرح
-          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 3v10M3 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </a>
-        <a href="#methods" class="btn btn-ghost">استعرض الطرق</a>
+        <a href="#steps" class="btn btn-primary" style="width:100%;justify-content:center">إعادة تعبئة أوريدو</a>
+        <a href="#steps" class="btn btn-ghost" style="width:100%;justify-content:center">دفع فواتير أوريدو</a>
+        <a href="#steps" class="btn btn-ghost" style="width:100%;justify-content:center">تعبئة رصيد أوريدو</a>
       </div>
     </div>
   </header>
