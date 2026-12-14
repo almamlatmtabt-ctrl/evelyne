@@ -130,61 +130,70 @@
       height: 60px;
     }
 
-    .nav-brand {
+    /* Hamburger */
+    .hamburger {
+      background: none;
+      border: none;
+      cursor: pointer;
       display: flex;
-      align-items: center;
-      gap: 10px;
-      text-decoration: none;
-      color: var(--text);
+      flex-direction: column;
+      gap: 5px;
+      padding: 8px;
+      z-index: 101;
     }
 
-    .nav-logo {
-      width: 36px;
-      height: 36px;
-      background: var(--navy);
-      border-radius: 10px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .nav-logo svg { width: 20px; height: 20px; }
-
-    .nav-brand-text {
-      font-family: var(--font-display);
-      font-weight: 700;
-      font-size: 15px;
-      line-height: 1.3;
-    }
-
-    .nav-brand-sub {
-      font-size: 11px;
-      font-weight: 400;
-      color: var(--text-muted);
+    .hamburger span {
       display: block;
+      width: 24px;
+      height: 2.5px;
+      background: var(--text);
+      border-radius: 2px;
+      transition: transform 0.25s, opacity 0.25s;
     }
 
-    .nav-links {
-      display: flex;
-      gap: 6px;
-      list-style: none;
-    }
+    .hamburger.active span:nth-child(1) { transform: translateY(7.5px) rotate(45deg); }
+    .hamburger.active span:nth-child(2) { opacity: 0; }
+    .hamburger.active span:nth-child(3) { transform: translateY(-7.5px) rotate(-45deg); }
 
-    .nav-links a {
+    /* Language Button */
+    .lang-btn {
+      background: var(--accent);
+      color: #fff;
+      border: none;
+      border-radius: 100px;
+      padding: 6px 16px;
+      font-family: var(--font-body);
       font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background var(--transition);
+    }
+
+    .lang-btn:hover { background: var(--accent-dark); }
+
+    /* Mobile Menu */
+    .mobile-menu {
+      display: none;
+      flex-direction: column;
+      gap: 4px;
+      padding: 8px 24px 20px;
+      border-top: 1px solid var(--border);
+    }
+
+    .mobile-menu.active { display: flex; }
+
+    .mobile-menu a {
+      font-size: 15px;
       font-weight: 500;
       color: var(--text-secondary);
       text-decoration: none;
-      padding: 6px 14px;
-      border-radius: 100px;
-      transition: background var(--transition), color var(--transition);
+      padding: 10px 0;
+      border-bottom: 1px solid var(--border);
+      transition: color var(--transition);
     }
 
-    .nav-links a:hover { background: var(--accent-soft); color: var(--accent); }
-
-    @media (max-width: 600px) {
-      .nav-links { display: none; }
-    }
+    .mobile-menu a:last-child { border-bottom: none; }
+    .mobile-menu a:hover { color: var(--accent); }
 
     /* ═══════════ HERO ═══════════ */
     .hero {
@@ -744,21 +753,24 @@
   <!-- ═══ NAV ═══ -->
   <nav class="nav">
     <div class="nav-inner">
-      <a href="#" class="nav-brand">
-        <div class="nav-logo">
-          <svg viewBox="0 0 24 24" fill="none"><path d="M12 2L2 7l10 5 10-5-10-5z" fill="#D4A843"/><path d="M2 17l10 5 10-5" stroke="#fff" stroke-width="1.5" stroke-linecap="round"/><path d="M2 12l10 5 10-5" stroke="rgba(255,255,255,0.4)" stroke-width="1.5" stroke-linecap="round"/></svg>
-        </div>
-        <div>
-          <span class="nav-brand-text">إدارات للإتصالات</span>
-          <span class="nav-brand-sub">Edarat Group</span>
-        </div>
-      </a>
-      <ul class="nav-links">
-        <li><a href="#methods">الطرق</a></li>
-        <li><a href="#steps">الخطوات</a></li>
-        <li><a href="about.html">من نحن</a></li>
-        <li><a href="contact.html">تواصل معنا</a></li>
-      </ul>
+      <!-- Hamburger Menu -->
+      <button class="hamburger" id="menuToggle" aria-label="القائمة">
+        <span></span><span></span><span></span>
+      </button>
+
+      <!-- Language Switch -->
+      <button class="lang-btn" id="langSwitch">EN</button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html">الرئيسية</a>
+      <a href="#methods">الطرق</a>
+      <a href="#steps">الخطوات</a>
+      <a href="about.html">من نحن</a>
+      <a href="contact.html">تواصل معنا</a>
+      <a href="privacy.html">سياسة الخصوصية</a>
+      <a href="terms.html">شروط الاستخدام</a>
     </div>
   </nav>
 
@@ -1159,6 +1171,20 @@
   </footer>
 
   <script>
+    // Hamburger menu toggle
+    document.getElementById('menuToggle').addEventListener('click', function() {
+      this.classList.toggle('active');
+      document.getElementById('mobileMenu').classList.toggle('active');
+    });
+
+    // Close menu on link click
+    document.querySelectorAll('.mobile-menu a').forEach(function(link) {
+      link.addEventListener('click', function() {
+        document.getElementById('menuToggle').classList.remove('active');
+        document.getElementById('mobileMenu').classList.remove('active');
+      });
+    });
+
     // Tab switching
     function switchTab(tabId) {
       document.querySelectorAll('.tab-btn').forEach(function(btn) {
