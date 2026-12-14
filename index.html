@@ -307,43 +307,17 @@
 
     .btn-ghost:hover { background: rgba(255,255,255,0.12); }
 
-    /* ═══════════ TRUST BAR ═══════════ */
-    .trust-bar {
-      background: var(--bg-alt);
-      border-bottom: 1px solid var(--border);
-      padding: 20px 24px;
+    /* ═══════════ BANNER ═══════════ */
+    .banner {
+      width: 100%;
+      line-height: 0;
     }
 
-    .trust-inner {
-      max-width: 960px;
-      margin: 0 auto;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 32px;
-      flex-wrap: wrap;
+    .banner img {
+      width: 100%;
+      height: auto;
+      display: block;
     }
-
-    .trust-item {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 13px;
-      font-weight: 500;
-      color: var(--text-secondary);
-    }
-
-    .trust-icon {
-      width: 28px;
-      height: 28px;
-      border-radius: 50%;
-      background: var(--accent-soft);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-
-    .trust-icon svg { width: 14px; height: 14px; }
 
     /* ═══════════ CONTAINER ═══════════ */
     .container { max-width: 960px; margin: 0 auto; padding: 0 24px; }
@@ -825,28 +799,9 @@
     </div>
   </header>
 
-  <!-- ═══ TRUST BAR ═══ -->
-  <div class="trust-bar">
-    <div class="trust-inner">
-      <div class="trust-item">
-        <div class="trust-icon">
-          <svg viewBox="0 0 24 24" fill="none"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="var(--accent)" stroke-width="2"/></svg>
-        </div>
-        معلومات موثوقة ومحدثة
-      </div>
-      <div class="trust-item">
-        <div class="trust-icon">
-          <svg viewBox="0 0 24 24" fill="none"><path d="M22 11.08V12a10 10 0 11-5.93-9.14" stroke="var(--accent)" stroke-width="2" stroke-linecap="round"/><path d="M22 4L12 14.01l-3-3" stroke="var(--accent)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        </div>
-        شرح خطوة بخطوة
-      </div>
-      <div class="trust-item">
-        <div class="trust-icon">
-          <svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="var(--accent)" stroke-width="2"/><path d="M12 6v6l4 2" stroke="var(--accent)" stroke-width="2" stroke-linecap="round"/></svg>
-        </div>
-        تعبئة في أقل من دقيقة
-      </div>
-    </div>
+  <!-- ═══ BANNER ═══ -->
+  <div class="banner">
+    <img src="banner.jpg" alt="دليل تعبئة رصيد أوريدو الكويت — إدارات للإتصالات وتقنية المعلومات" width="1200" height="1200">
   </div>
 
   <!-- ═══ METHODS ═══ -->
