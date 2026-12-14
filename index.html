@@ -130,6 +130,19 @@
       height: 60px;
     }
 
+    .nav-brand {
+      font-family: var(--font-display);
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text);
+      flex: 1;
+      text-align: center;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      padding: 0 12px;
+    }
+
     /* Hamburger */
     .hamburger {
       background: none;
@@ -757,6 +770,8 @@
       <button class="hamburger" id="menuToggle" aria-label="القائمة">
         <span></span><span></span><span></span>
       </button>
+
+      <span class="nav-brand">إدارات للإتصالات وتقنية المعلومات</span>
 
       <!-- Language Switch -->
       <a href="index-en.html" class="lang-btn" id="langSwitch">EN</a>
